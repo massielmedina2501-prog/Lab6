@@ -12,6 +12,7 @@ public class Main {
         departamentoProduccion.registrarArtista("Rosalía");
 
         System.out.println("--- Consultando catálogo desde el Depto. de Producción ---");
+        System.out.println("====== Bienvenido ========");
         departamentoProduccion.mostrarArtistas();
 
 
